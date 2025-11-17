@@ -1,0 +1,51 @@
+{
+  "cpu_information": [
+    {
+      "model": "Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz",
+      "speed": 2400,
+      "times": {
+        "user": 517921,
+        "nice": 0,
+        "sys": 600671,
+        "idle": 3389312,
+        "irq": 139500
+      }
+    },
+    {
+      "model": "Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz",
+      "speed": 2400,
+      "times": {
+        "user": 546234,
+        "nice": 0,
+        "sys": 364078,
+        "idle": 3597421,
+        "irq": 49625
+      }
+    },
+    {
+      "model": "Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz",
+      "speed": 2400,
+      "times": {
+        "user": 636890,
+        "nice": 0,
+        "sys": 350609,
+        "idle": 3520234,
+        "irq": 8875
+      }
+    },
+    {
+      "model": "Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz",
+      "speed": 2400,
+      "times": {
+        "user": 1053937,
+        "nice": 0,
+        "sys": 295640,
+        "idle": 3158156,
+        "irq": 3578
+      }
+    }
+  ],
+  "free_memory": 2188230656,
+  "Os_type": "Windows_NT",
+  "Home_Directory": "C:\\Users\\Administrator"
+}
